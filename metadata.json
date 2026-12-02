@@ -1,0 +1,10 @@
+{
+  "name": "Remix BONDE SCHOOL MANAGEMENT SYSTEM",
+  "description": "A comprehensive school management system tailored for the Kenyan Competency-Based Curriculum (CBC), featuring NEMIS integration, M-Pesa payments, and TSC staff tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
